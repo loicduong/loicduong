@@ -7,6 +7,7 @@ import subprocess
 USER = "loicduong"
 PLUGIN = "vite-plugin-vue-layouts-next"
 README = pathlib.Path(__file__).parent / "README.md"
+BRACKETS = {ord("["): "\\[", ord("]"): "\\]"}
 
 
 def gh(path):
@@ -36,7 +37,7 @@ def merged_prs():
     lines = []
     for item in items:
         repo = item["repository_url"].split("/repos/")[1]
-        title = re.sub(r"([\[\]])", r"\", item["title"])
+        title = item["title"].translate(BRACKETS)
         lines.append(f"[{title}]({item['html_url']}) in {repo} - {item['closed_at'][:10]}")
     return lines
 
