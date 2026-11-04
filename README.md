@@ -3,9 +3,24 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=AI+First+Web+Developer;Production-ready+AI+web+apps&vCenter=true" />
 
+<p align="center">
+  <samp>
+    <a href="https://www.loicduong.dev/">website</a> .
+    <a href="https://www.loicduong.dev/blog">blog</a> .
+    <a href="https://vue-layouts.loicduong.dev">plugin docs</a> .
+    <a href="https://www.linkedin.com/in/loicduong/">linkedin</a> .
+    <a href="https://x.com/locdpdev">x</a> .
+    <a href="mailto:locdp.dev@gmail.com">email</a>
+  </samp>
+</p>
+
+## Typed, tested, measured
+
 I make AI-built and AI-powered Vue and React web apps production-ready.
 
-I'm a web developer with 5+ years of production experience, based in Ho Chi Minh City. I work with Claude Code every day and I'm open to fixed-price projects.
+I'm a web developer in Ho Chi Minh City with 5+ years of production experience. I've worked at Teanis Technologies since 2021. Before this I was a Software Engineer at DEC Engineering.
+
+Currently working on [vite-plugin-vue-layouts-next](https://github.com/loicduong/vite-plugin-vue-layouts-next), a Vue layout plugin for Vite, and on AI features for web apps. I'm open to fixed-price projects.
 
 ## What I do
 
@@ -14,16 +29,38 @@ I'm a web developer with 5+ years of production experience, based in Ho Chi Minh
 
 ## Open source
 
-I maintain [vite-plugin-vue-layouts-next](https://github.com/loicduong/vite-plugin-vue-layouts-next), a Vue layout plugin for Vite. [Docs](https://vue-layouts.loicduong.dev).
-
 ![Stars](https://img.shields.io/github/stars/loicduong/vite-plugin-vue-layouts-next?style=flat-square)
 ![npm downloads](https://img.shields.io/npm/dm/vite-plugin-vue-layouts-next?style=flat-square)
 
-I also have merged pull requests in:
+<table><tr><td valign="top" width="50%">
 
-- [unovue/shadcn-vue](https://github.com/unovue/shadcn-vue/pulls?q=is%3Apr+is%3Amerged+author%3Aloicduong)
-- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD/pulls?q=is%3Apr+is%3Amerged+author%3Aloicduong)
-- [youzan/vant](https://github.com/youzan/vant/pulls?q=is%3Apr+is%3Amerged+author%3Aloicduong)
+### Recent releases
+<!-- releases starts -->
+[vite-plugin-vue-layouts-next v3.3.1](https://github.com/loicduong/vite-plugin-vue-layouts-next/releases/tag/v3.3.1) - 2026-10-20
+
+[vite-plugin-vue-layouts-next v3.3.0](https://github.com/loicduong/vite-plugin-vue-layouts-next/releases/tag/v3.3.0) - 2026-10-09
+
+[vite-plugin-vue-layouts-next v3.2.0](https://github.com/loicduong/vite-plugin-vue-layouts-next/releases/tag/v3.2.0) - 2026-10-01
+
+[vite-plugin-vue-layouts-next v3.1.0](https://github.com/loicduong/vite-plugin-vue-layouts-next/releases/tag/v3.1.0) - 2026-09-21
+
+[vite-plugin-vue-layouts-next v3.0.0](https://github.com/loicduong/vite-plugin-vue-layouts-next/releases/tag/v3.0.0) - 2026-09-03
+<!-- releases ends -->
+</td><td valign="top" width="50%">
+
+### Recent merged PRs
+<!-- prs starts -->
+[fix(combobox): keep input group inside the popup](https://github.com/unovue/shadcn-vue/pull/1993) in unovue/shadcn-vue - 2026-11-03
+
+[chore: enforce LF line endings via .gitattributes](https://github.com/unovue/shadcn-vue/pull/1992) in unovue/shadcn-vue - 2026-11-03
+
+[chore(templates): bump vite template to vite 8](https://github.com/unovue/shadcn-vue/pull/1990) in unovue/shadcn-vue - 2026-11-03
+
+[docs(skills): sync shadcn-vue skill with current CLI and registry](https://github.com/unovue/shadcn-vue/pull/1964) in unovue/shadcn-vue - 2026-10-28
+
+[fix(carousel): avoid translate clash with button active state](https://github.com/unovue/shadcn-vue/pull/1970) in unovue/shadcn-vue - 2026-10-28
+<!-- prs ends -->
+</td></tr></table>
 
 ## SKILL.md
 
@@ -71,7 +108,3 @@ I also have merged pull requests in:
 ## Contact
 
 Send the repo or URL, what breaks, and what done looks like. I reply in writing.
-
-- Website: [loicduong.dev](https://www.loicduong.dev/)
-- Email: [locdp.dev@gmail.com](mailto:locdp.dev@gmail.com)
-- LinkedIn: [in/loicduong](https://www.linkedin.com/in/loicduong/)
