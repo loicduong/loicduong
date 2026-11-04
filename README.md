@@ -6,7 +6,6 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 <p align="center">
   <samp>
     <a href="https://www.loicduong.dev/">website</a> .
-    <a href="https://www.loicduong.dev/blog">blog</a> .
     <a href="https://vue-layouts.loicduong.dev">plugin docs</a> .
     <a href="https://www.linkedin.com/in/loicduong/">linkedin</a> .
     <a href="https://x.com/locdpdev">x</a> .
