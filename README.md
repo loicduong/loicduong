@@ -49,6 +49,8 @@ Currently working on [vite-plugin-vue-layouts-next](https://github.com/loicduong
 
 ### Recent merged PRs
 <!-- prs starts -->
+[feat(docs): add English llms output](https://github.com/walkinglabs/learn-harness-engineering/pull/36) in walkinglabs/learn-harness-engineering - 2026-11-21
+
 [fix(combobox): keep input group inside the popup](https://github.com/unovue/shadcn-vue/pull/1993) in unovue/shadcn-vue - 2026-11-03
 
 [chore: enforce LF line endings via .gitattributes](https://github.com/unovue/shadcn-vue/pull/1992) in unovue/shadcn-vue - 2026-11-03
@@ -56,8 +58,6 @@ Currently working on [vite-plugin-vue-layouts-next](https://github.com/loicduong
 [chore(templates): bump vite template to vite 8](https://github.com/unovue/shadcn-vue/pull/1990) in unovue/shadcn-vue - 2026-11-03
 
 [docs(skills): sync shadcn-vue skill with current CLI and registry](https://github.com/unovue/shadcn-vue/pull/1964) in unovue/shadcn-vue - 2026-10-28
-
-[fix(carousel): avoid translate clash with button active state](https://github.com/unovue/shadcn-vue/pull/1970) in unovue/shadcn-vue - 2026-10-28
 <!-- prs ends -->
 </td></tr></table>
 
