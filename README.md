@@ -35,6 +35,8 @@ Currently working on [vite-plugin-vue-layouts-next](https://github.com/loicduong
 
 ### Recent releases
 <!-- releases starts -->
+[vite-plugin-vue-layouts-next v3.3.2](https://github.com/loicduong/vite-plugin-vue-layouts-next/releases/tag/v3.3.2) - 2026-12-08
+
 [vite-plugin-vue-layouts-next v3.3.1](https://github.com/loicduong/vite-plugin-vue-layouts-next/releases/tag/v3.3.1) - 2026-10-20
 
 [vite-plugin-vue-layouts-next v3.3.0](https://github.com/loicduong/vite-plugin-vue-layouts-next/releases/tag/v3.3.0) - 2026-10-09
@@ -42,8 +44,6 @@ Currently working on [vite-plugin-vue-layouts-next](https://github.com/loicduong
 [vite-plugin-vue-layouts-next v3.2.0](https://github.com/loicduong/vite-plugin-vue-layouts-next/releases/tag/v3.2.0) - 2026-10-01
 
 [vite-plugin-vue-layouts-next v3.1.0](https://github.com/loicduong/vite-plugin-vue-layouts-next/releases/tag/v3.1.0) - 2026-09-21
-
-[vite-plugin-vue-layouts-next v3.0.0](https://github.com/loicduong/vite-plugin-vue-layouts-next/releases/tag/v3.0.0) - 2026-09-03
 <!-- releases ends -->
 </td><td valign="top" width="50%">
 
