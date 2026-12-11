@@ -28,7 +28,6 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 ## Featured
 
 - **[vite-plugin-vue-layouts-next](https://github.com/loicduong/vite-plugin-vue-layouts-next):** Vue layout plugin for Vite 8, Vue 3 and Vue Router 5.
-- **[prepdesk](https://github.com/loicduong/prepdesk):** paid AI web app demo with Next.js, Supabase, Stripe subscriptions and the Claude API.
 - Contributor to [shadcn-vue](https://github.com/unovue/shadcn-vue).
 
 ## Open source
